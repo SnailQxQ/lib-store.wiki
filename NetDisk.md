@@ -8,5 +8,6 @@ FFmpeg + Nginx
 后台管理模块开发中、、、、
 
 前端：https://github.com/aRidiculousBoy/netdisk
+后端：https://github.com/SnailQxQ/lib-store
 ![1679735707982](https://user-images.githubusercontent.com/50403161/227710081-3449bfac-d820-4a78-8ee7-60b210b23895.jpg)
 ![1679735946504](https://user-images.githubusercontent.com/50403161/227710084-8aec5ca0-b906-4538-a33e-50c693020026.jpg)
